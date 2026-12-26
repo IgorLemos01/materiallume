@@ -1,0 +1,26 @@
+# Roteiro: Virada do ano letivo
+
+- **Público:** direção da escola e secretaria da rede.
+- **Objetivo:** Criar as turmas do novo ano letivo e levar os alunos para elas. Nada do ano anterior se perde.
+- **Duração total:** 150 s (2 min 30 s).
+- **Manual:** `docs/academy/usuario/direcao/virada-de-ano.md`
+
+| Nº | Duração (s) | Narração | Captura | O que animar | Texto na tela |
+|---|---|---|---|---|---|
+| 1 | 8 | Você vai aprender: virada do ano letivo. Simular, ajustar, aplicar e desfazer. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom suave na tela inteira; título entra com fade | Virada do ano letivo |
+| 2 | 10 | Abra Virada do ano no menu Gestão. Escolha a escola e o ano de origem. O ano de destino é o seguinte. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom em "Virada do ano", destaque nos campos escola e ano | Escolher escola e ano |
+| 3 | 8 | Clique em Simular. Nada é gravado. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom no botão "Simular", destaque amarelo, cursor clicando | Simular |
+| 4 | 15 | Confira a proposta: turmas que serão criadas, alunos de cada turma nova, quem ficou sem destino e por quê, professores sugeridos. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom nas quatro seções da proposta, destaque em cada uma | Proposta da simulação |
+| 5 | 15 | Ajuste: em Turmas de origem, mude código, série ou turno da turma nova. Crie turma nova (ex.: retidos). Para cada aluno: passou, retido, outra turma ou saiu. Use busca e filtro "Só quem está sem destino". | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom nos controles de ajuste, destaque em "criar turma nova", busca e filtro | Ajustar simulação |
+| 6 | 10 | Cada mudança refaz a simulação no servidor. Repita até não sobrar aluno sem destino. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | seta circular "refaz simulação" aparece, contador "sem destino" zera | Simulação no servidor |
+| 7 | 10 | Clique em Ir para aplicar. Aviso diz quantas turmas criadas, alunos para turma nova, quantos saem. Marque a confirmação e clique em Aplicar virada. O sistema só sugere a série seguinte. Nada é decidido por nota. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom no botão "Ir para aplicar", destaque no aviso com números, botão "Aplicar virada" | Aplicar virada |
+| 8 | 12 | Série avança: 6º vira 7º, 1ª série vira 2ª série, 9º ano vira 1ª série se tem ensino médio. Código acompanha: EF6-MA vira EF7-MA, 9A vira 1A. Texto desconhecido: você decide. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | tabela de exemplos de série/código aparece com animação linha a linha | Como a série avança |
+| 9 | 10 | Turmas que concluem: alunos ficam sem destino até marcar "Saiu". Retido continua na mesma série, turma comum, nunca turma só de retidos. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom em "Turmas que concluem", destaque em "sem destino" e "Saiu" | Turmas que concluem |
+| 10 | 10 | O que muda: matrícula antiga termina 31/12, nova começa 01/01. Provas, notas, presenças, autorizações ficam na turma antiga. Professores não são copiados: confirme na tela Equipe. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | ícones de datas, provas/notas/presenças, "professores não copiados" aparecem | O que muda |
+| 11 | 10 | Recusas: "Dados mudaram" (simula de novo), "Alunos sem destino" (decida cada um), "Aula aberta" (peça para fechar), "Já virou este ano". Dois cliques não duplicam. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | lista de recusas aparece, ícone de "não duplica" | Quando é recusada |
+| 12 | 10 | Depois de aplicar: resultado com turmas criadas e matrículas novas. Professores sugeridos: nada copiado, use "Abrir a Equipe". Viradas desta escola: botão Desfazer virada (só direção). | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom no resultado, botão "Abrir a Equipe", botão "Desfazer virada" | Depois de aplicar |
+| 13 | 10 | Desfazer: só direção, enquanto nada lançado no ano novo. Depois de prova, chamada, aula, plano, professor na turma nova ou importação, não dá mais. Tela mostra o motivo. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom no botão "Desfazer virada", lista de bloqueios aparece | Desfazer |
+| 14 | 10 | Privacidade: nomes só na tela, não na URL, não no servidor, não no navegador. Ajustes na memória da página. Auditoria sem nomes. Migrações 0072 e 0091. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | ícones de "privacidade", "memória da página", "auditoria" aparecem | Privacidade e migrações |
+| 15 | 18 | Resumo. 1. Simular, ajustar até zerar "sem destino", aplicar; série avança automaticamente, você confirma. 2. Nada decide por nota; professores não copiados; matrícula antiga termina 31/12. 3. Desfazer só direção e enquanto nada lançado no ano novo; privacidade total. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | três tópicos entram um a um; transição de saída | Resumo em 3 pontos |
+
+Última cena: resumo em 3 pontos, na ordem acima.
