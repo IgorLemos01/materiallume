@@ -1,0 +1,1475 @@
+{
+  "commit": "0d3f4b1",
+  "itens": [
+    {
+      "rota": "/aluno",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "aluno/aluno-1440.png"
+    },
+    {
+      "rota": "/aluno",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "aluno/aluno-375.png"
+    },
+    {
+      "rota": "/aluno",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "aluno/aluno-768.png"
+    },
+    {
+      "rota": "/aluno/aula",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "aluno/aluno-aula-1440.png"
+    },
+    {
+      "rota": "/aluno/aula",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "aluno/aluno-aula-375.png"
+    },
+    {
+      "rota": "/aluno/aula",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "aluno/aluno-aula-768.png"
+    },
+    {
+      "rota": "/aluno/coach",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "aluno/aluno-coach-1440.png"
+    },
+    {
+      "rota": "/aluno/coach",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "aluno/aluno-coach-375.png"
+    },
+    {
+      "rota": "/aluno/coach",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "aluno/aluno-coach-768.png"
+    },
+    {
+      "rota": "/aluno/notas",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "aluno/aluno-notas-1440.png"
+    },
+    {
+      "rota": "/aluno/notas",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "aluno/aluno-notas-375.png"
+    },
+    {
+      "rota": "/aluno/notas",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "aluno/aluno-notas-768.png"
+    },
+    {
+      "rota": "/aluno/professor-ia",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "aluno/aluno-professor-ia-1440.png"
+    },
+    {
+      "rota": "/aluno/professor-ia",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "aluno/aluno-professor-ia-375.png"
+    },
+    {
+      "rota": "/aluno/professor-ia",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "aluno/aluno-professor-ia-768.png"
+    },
+    {
+      "rota": "/aluno/resultado",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "aluno/aluno-resultado-1440.png"
+    },
+    {
+      "rota": "/aluno/resultado",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "aluno/aluno-resultado-375.png"
+    },
+    {
+      "rota": "/aluno/resultado",
+      "perfil": "aluno",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "aluno/aluno-resultado-768.png"
+    },
+    {
+      "rota": "/gestao",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-1440.png"
+    },
+    {
+      "rota": "/gestao",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-375.png"
+    },
+    {
+      "rota": "/gestao",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-768.png"
+    },
+    {
+      "rota": "/gestao/acolhimento",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-acolhimento-1440.png"
+    },
+    {
+      "rota": "/gestao/acolhimento",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-acolhimento-375.png"
+    },
+    {
+      "rota": "/gestao/acolhimento",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-acolhimento-768.png"
+    },
+    {
+      "rota": "/gestao/anulacoes",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-anulacoes-1440.png"
+    },
+    {
+      "rota": "/gestao/anulacoes",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-anulacoes-375.png"
+    },
+    {
+      "rota": "/gestao/anulacoes",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-anulacoes-768.png"
+    },
+    {
+      "rota": "/gestao/anulacoes",
+      "perfil": "gestao",
+      "estado": "carregando",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-anulacoes-carregando-1440.png"
+    },
+    {
+      "rota": "/gestao/anulacoes",
+      "perfil": "gestao",
+      "estado": "carregando",
+      "largura": 375,
+      "arquivo": "gestao/gestao-anulacoes-carregando-375.png"
+    },
+    {
+      "rota": "/gestao/anulacoes",
+      "perfil": "gestao",
+      "estado": "carregando",
+      "largura": 768,
+      "arquivo": "gestao/gestao-anulacoes-carregando-768.png"
+    },
+    {
+      "rota": "/gestao/anulacoes",
+      "perfil": "gestao",
+      "estado": "erro",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-anulacoes-erro-1440.png"
+    },
+    {
+      "rota": "/gestao/anulacoes",
+      "perfil": "gestao",
+      "estado": "erro",
+      "largura": 375,
+      "arquivo": "gestao/gestao-anulacoes-erro-375.png"
+    },
+    {
+      "rota": "/gestao/anulacoes",
+      "perfil": "gestao",
+      "estado": "erro",
+      "largura": 768,
+      "arquivo": "gestao/gestao-anulacoes-erro-768.png"
+    },
+    {
+      "rota": "/gestao/aparelhos",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-aparelhos-1440.png"
+    },
+    {
+      "rota": "/gestao/aparelhos",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-aparelhos-375.png"
+    },
+    {
+      "rota": "/gestao/aparelhos",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-aparelhos-768.png"
+    },
+    {
+      "rota": "/gestao/aparelhos",
+      "perfil": "gestao",
+      "estado": "carregando",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-aparelhos-carregando-1440.png"
+    },
+    {
+      "rota": "/gestao/aparelhos",
+      "perfil": "gestao",
+      "estado": "carregando",
+      "largura": 375,
+      "arquivo": "gestao/gestao-aparelhos-carregando-375.png"
+    },
+    {
+      "rota": "/gestao/aparelhos",
+      "perfil": "gestao",
+      "estado": "carregando",
+      "largura": 768,
+      "arquivo": "gestao/gestao-aparelhos-carregando-768.png"
+    },
+    {
+      "rota": "/gestao/aparelhos",
+      "perfil": "gestao",
+      "estado": "erro",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-aparelhos-erro-1440.png"
+    },
+    {
+      "rota": "/gestao/aparelhos",
+      "perfil": "gestao",
+      "estado": "erro",
+      "largura": 375,
+      "arquivo": "gestao/gestao-aparelhos-erro-375.png"
+    },
+    {
+      "rota": "/gestao/aparelhos",
+      "perfil": "gestao",
+      "estado": "erro",
+      "largura": 768,
+      "arquivo": "gestao/gestao-aparelhos-erro-768.png"
+    },
+    {
+      "rota": "/gestao/classroom",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-classroom-1440.png"
+    },
+    {
+      "rota": "/gestao/classroom",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-classroom-375.png"
+    },
+    {
+      "rota": "/gestao/classroom",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-classroom-768.png"
+    },
+    {
+      "rota": "/gestao/consentimentos",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-consentimentos-1440.png"
+    },
+    {
+      "rota": "/gestao/consentimentos",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-consentimentos-375.png"
+    },
+    {
+      "rota": "/gestao/consentimentos",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-consentimentos-768.png"
+    },
+    {
+      "rota": "/gestao/convites",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-convites-1440.png"
+    },
+    {
+      "rota": "/gestao/convites",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-convites-375.png"
+    },
+    {
+      "rota": "/gestao/convites",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-convites-768.png"
+    },
+    {
+      "rota": "/gestao/correcoes-de-nota",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-correcoes-de-nota-1440.png"
+    },
+    {
+      "rota": "/gestao/correcoes-de-nota",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-correcoes-de-nota-375.png"
+    },
+    {
+      "rota": "/gestao/correcoes-de-nota",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-correcoes-de-nota-768.png"
+    },
+    {
+      "rota": "/gestao/equipe",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-equipe-1440.png"
+    },
+    {
+      "rota": "/gestao/equipe",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-equipe-375.png"
+    },
+    {
+      "rota": "/gestao/equipe",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-equipe-768.png"
+    },
+    {
+      "rota": "/gestao/equipe/desligar",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-equipe-desligar-1440.png"
+    },
+    {
+      "rota": "/gestao/equipe/desligar",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-equipe-desligar-375.png"
+    },
+    {
+      "rota": "/gestao/equipe/desligar",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-equipe-desligar-768.png"
+    },
+    {
+      "rota": "/gestao/ia-reportes",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-ia-reportes-1440.png"
+    },
+    {
+      "rota": "/gestao/ia-reportes",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-ia-reportes-375.png"
+    },
+    {
+      "rota": "/gestao/ia-reportes",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-ia-reportes-768.png"
+    },
+    {
+      "rota": "/gestao/importar",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-importar-1440.png"
+    },
+    {
+      "rota": "/gestao/importar",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-importar-375.png"
+    },
+    {
+      "rota": "/gestao/importar",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-importar-768.png"
+    },
+    {
+      "rota": "/gestao/incidentes",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-incidentes-1440.png"
+    },
+    {
+      "rota": "/gestao/incidentes",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-incidentes-375.png"
+    },
+    {
+      "rota": "/gestao/incidentes",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-incidentes-768.png"
+    },
+    {
+      "rota": "/gestao/indicadores",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-indicadores-1440.png"
+    },
+    {
+      "rota": "/gestao/indicadores",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-indicadores-375.png"
+    },
+    {
+      "rota": "/gestao/indicadores",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-indicadores-768.png"
+    },
+    {
+      "rota": "/gestao/instalacao",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-instalacao-1440.png"
+    },
+    {
+      "rota": "/gestao/instalacao",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-instalacao-375.png"
+    },
+    {
+      "rota": "/gestao/instalacao",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-instalacao-768.png"
+    },
+    {
+      "rota": "/gestao/matriculas",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-matriculas-1440.png"
+    },
+    {
+      "rota": "/gestao/matriculas",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-matriculas-375.png"
+    },
+    {
+      "rota": "/gestao/matriculas",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-matriculas-768.png"
+    },
+    {
+      "rota": "/gestao/matriculas",
+      "perfil": "gestao",
+      "estado": "carregando",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-matriculas-carregando-1440.png"
+    },
+    {
+      "rota": "/gestao/matriculas",
+      "perfil": "gestao",
+      "estado": "carregando",
+      "largura": 375,
+      "arquivo": "gestao/gestao-matriculas-carregando-375.png"
+    },
+    {
+      "rota": "/gestao/matriculas",
+      "perfil": "gestao",
+      "estado": "carregando",
+      "largura": 768,
+      "arquivo": "gestao/gestao-matriculas-carregando-768.png"
+    },
+    {
+      "rota": "/gestao/matriculas",
+      "perfil": "gestao",
+      "estado": "vazio",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-matriculas-vazio-1440.png"
+    },
+    {
+      "rota": "/gestao/matriculas",
+      "perfil": "gestao",
+      "estado": "vazio",
+      "largura": 375,
+      "arquivo": "gestao/gestao-matriculas-vazio-375.png"
+    },
+    {
+      "rota": "/gestao/matriculas",
+      "perfil": "gestao",
+      "estado": "vazio",
+      "largura": 768,
+      "arquivo": "gestao/gestao-matriculas-vazio-768.png"
+    },
+    {
+      "rota": "/gestao/professor-ia",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-professor-ia-1440.png"
+    },
+    {
+      "rota": "/gestao/professor-ia",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-professor-ia-375.png"
+    },
+    {
+      "rota": "/gestao/professor-ia",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-professor-ia-768.png"
+    },
+    {
+      "rota": "/gestao/provas",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-provas-1440.png"
+    },
+    {
+      "rota": "/gestao/provas",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-provas-375.png"
+    },
+    {
+      "rota": "/gestao/provas",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-provas-768.png"
+    },
+    {
+      "rota": "/gestao/resultado-ano",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-resultado-ano-1440.png"
+    },
+    {
+      "rota": "/gestao/resultado-ano",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-resultado-ano-375.png"
+    },
+    {
+      "rota": "/gestao/resultado-ano",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-resultado-ano-768.png"
+    },
+    {
+      "rota": "/gestao/sincronizacao",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-sincronizacao-1440.png"
+    },
+    {
+      "rota": "/gestao/sincronizacao",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-sincronizacao-375.png"
+    },
+    {
+      "rota": "/gestao/sincronizacao",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-sincronizacao-768.png"
+    },
+    {
+      "rota": "/gestao/virada-ano",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "gestao/gestao-virada-ano-1440.png"
+    },
+    {
+      "rota": "/gestao/virada-ano",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "gestao/gestao-virada-ano-375.png"
+    },
+    {
+      "rota": "/gestao/virada-ano",
+      "perfil": "gestao",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "gestao/gestao-virada-ano-768.png"
+    },
+    {
+      "rota": "/professor",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-1440.png"
+    },
+    {
+      "rota": "/professor",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-375.png"
+    },
+    {
+      "rota": "/professor",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-768.png"
+    },
+    {
+      "rota": "/professor/acolhimento",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-acolhimento-1440.png"
+    },
+    {
+      "rota": "/professor/acolhimento",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-acolhimento-375.png"
+    },
+    {
+      "rota": "/professor/acolhimento",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-acolhimento-768.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-aula-1440.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-aula-375.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-aula-768.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "carregando",
+      "largura": 1440,
+      "arquivo": "professor/professor-aula-carregando-1440.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "carregando",
+      "largura": 375,
+      "arquivo": "professor/professor-aula-carregando-375.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "carregando",
+      "largura": 768,
+      "arquivo": "professor/professor-aula-carregando-768.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "dialogo",
+      "largura": 1440,
+      "arquivo": "professor/professor-aula-dialogo-1440.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "dialogo",
+      "largura": 375,
+      "arquivo": "professor/professor-aula-dialogo-375.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "dialogo",
+      "largura": 768,
+      "arquivo": "professor/professor-aula-dialogo-768.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "erro",
+      "largura": 1440,
+      "arquivo": "professor/professor-aula-erro-1440.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "erro",
+      "largura": 375,
+      "arquivo": "professor/professor-aula-erro-375.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "erro",
+      "largura": 768,
+      "arquivo": "professor/professor-aula-erro-768.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "lousa-atividade",
+      "largura": 1920,
+      "arquivo": "professor/professor-aula-lousa-atividade-1920.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "lousa-aula-aberta",
+      "largura": 1920,
+      "arquivo": "professor/professor-aula-lousa-aula-aberta-1920.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "lousa-quadro-desligado",
+      "largura": 1920,
+      "arquivo": "professor/professor-aula-lousa-quadro-desligado-1920.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "sucesso",
+      "largura": 1440,
+      "arquivo": "professor/professor-aula-sucesso-1440.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "sucesso",
+      "largura": 375,
+      "arquivo": "professor/professor-aula-sucesso-375.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "sucesso",
+      "largura": 768,
+      "arquivo": "professor/professor-aula-sucesso-768.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 1440,
+      "arquivo": "professor/professor-aula-vazio-1440.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 375,
+      "arquivo": "professor/professor-aula-vazio-375.png"
+    },
+    {
+      "rota": "/professor/aula",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 768,
+      "arquivo": "professor/professor-aula-vazio-768.png"
+    },
+    {
+      "rota": "/professor/biblioteca",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-biblioteca-1440.png"
+    },
+    {
+      "rota": "/professor/biblioteca",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-biblioteca-375.png"
+    },
+    {
+      "rota": "/professor/biblioteca",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-biblioteca-768.png"
+    },
+    {
+      "rota": "/professor/chamada",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-chamada-1440.png"
+    },
+    {
+      "rota": "/professor/chamada",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-chamada-375.png"
+    },
+    {
+      "rota": "/professor/chamada",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-chamada-768.png"
+    },
+    {
+      "rota": "/professor/chamada",
+      "perfil": "professor",
+      "estado": "carregando",
+      "largura": 1440,
+      "arquivo": "professor/professor-chamada-carregando-1440.png"
+    },
+    {
+      "rota": "/professor/chamada",
+      "perfil": "professor",
+      "estado": "carregando",
+      "largura": 375,
+      "arquivo": "professor/professor-chamada-carregando-375.png"
+    },
+    {
+      "rota": "/professor/chamada",
+      "perfil": "professor",
+      "estado": "carregando",
+      "largura": 768,
+      "arquivo": "professor/professor-chamada-carregando-768.png"
+    },
+    {
+      "rota": "/professor/chamada",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 1440,
+      "arquivo": "professor/professor-chamada-vazio-1440.png"
+    },
+    {
+      "rota": "/professor/chamada",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 375,
+      "arquivo": "professor/professor-chamada-vazio-375.png"
+    },
+    {
+      "rota": "/professor/chamada",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 768,
+      "arquivo": "professor/professor-chamada-vazio-768.png"
+    },
+    {
+      "rota": "/professor/conteudo",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-conteudo-1440.png"
+    },
+    {
+      "rota": "/professor/conteudo",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-conteudo-375.png"
+    },
+    {
+      "rota": "/professor/conteudo",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-conteudo-768.png"
+    },
+    {
+      "rota": "/professor/conteudo",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 1440,
+      "arquivo": "professor/professor-conteudo-vazio-1440.png"
+    },
+    {
+      "rota": "/professor/conteudo",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 375,
+      "arquivo": "professor/professor-conteudo-vazio-375.png"
+    },
+    {
+      "rota": "/professor/conteudo",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 768,
+      "arquivo": "professor/professor-conteudo-vazio-768.png"
+    },
+    {
+      "rota": "/professor/copiloto",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-copiloto-1440.png"
+    },
+    {
+      "rota": "/professor/copiloto",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-copiloto-375.png"
+    },
+    {
+      "rota": "/professor/copiloto",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-copiloto-768.png"
+    },
+    {
+      "rota": "/professor/indicadores",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-indicadores-1440.png"
+    },
+    {
+      "rota": "/professor/indicadores",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-indicadores-375.png"
+    },
+    {
+      "rota": "/professor/indicadores",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-indicadores-768.png"
+    },
+    {
+      "rota": "/professor/provas",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-1440.png"
+    },
+    {
+      "rota": "/professor/provas",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-375.png"
+    },
+    {
+      "rota": "/professor/provas",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-768.png"
+    },
+    {
+      "rota": "/professor/provas/caderno",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-caderno-1440.png"
+    },
+    {
+      "rota": "/professor/provas/caderno",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-caderno-375.png"
+    },
+    {
+      "rota": "/professor/provas/caderno",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-caderno-768.png"
+    },
+    {
+      "rota": "/professor/provas",
+      "perfil": "professor",
+      "estado": "carregando",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-carregando-1440.png"
+    },
+    {
+      "rota": "/professor/provas",
+      "perfil": "professor",
+      "estado": "carregando",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-carregando-375.png"
+    },
+    {
+      "rota": "/professor/provas",
+      "perfil": "professor",
+      "estado": "carregando",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-carregando-768.png"
+    },
+    {
+      "rota": "/professor/provas/correcao",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-correcao-1440.png"
+    },
+    {
+      "rota": "/professor/provas/correcao",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-correcao-375.png"
+    },
+    {
+      "rota": "/professor/provas/correcao",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-correcao-768.png"
+    },
+    {
+      "rota": "/professor/provas/correcao/teste",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-correcao-teste-1440.png"
+    },
+    {
+      "rota": "/professor/provas/correcao/teste",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-correcao-teste-375.png"
+    },
+    {
+      "rota": "/professor/provas/correcao/teste",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-correcao-teste-768.png"
+    },
+    {
+      "rota": "/professor/provas/correcao",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-correcao-vazio-1440.png"
+    },
+    {
+      "rota": "/professor/provas/correcao",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-correcao-vazio-375.png"
+    },
+    {
+      "rota": "/professor/provas/correcao",
+      "perfil": "professor",
+      "estado": "vazio",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-correcao-vazio-768.png"
+    },
+    {
+      "rota": "/professor/provas/lote",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-lote-1440.png"
+    },
+    {
+      "rota": "/professor/provas/lote",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-lote-375.png"
+    },
+    {
+      "rota": "/professor/provas/lote",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-lote-768.png"
+    },
+    {
+      "rota": "/professor/provas/lote/sem-folha",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-lote-sem-folha-1440.png"
+    },
+    {
+      "rota": "/professor/provas/lote/sem-folha",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-lote-sem-folha-375.png"
+    },
+    {
+      "rota": "/professor/provas/lote/sem-folha",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-lote-sem-folha-768.png"
+    },
+    {
+      "rota": "/professor/provas/nova",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-nova-1440.png"
+    },
+    {
+      "rota": "/professor/provas/nova",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-nova-375.png"
+    },
+    {
+      "rota": "/professor/provas/nova",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-nova-768.png"
+    },
+    {
+      "rota": "/professor/provas/resultados",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-resultados-1440.png"
+    },
+    {
+      "rota": "/professor/provas/resultados",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-resultados-375.png"
+    },
+    {
+      "rota": "/professor/provas/resultados",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-resultados-768.png"
+    },
+    {
+      "rota": "/professor/provas/segunda-chamada",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-segunda-chamada-1440.png"
+    },
+    {
+      "rota": "/professor/provas/segunda-chamada",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-segunda-chamada-375.png"
+    },
+    {
+      "rota": "/professor/provas/segunda-chamada",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-segunda-chamada-768.png"
+    },
+    {
+      "rota": "/professor/provas/teste-fechamento",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-provas-teste-fechamento-1440.png"
+    },
+    {
+      "rota": "/professor/provas/teste-fechamento",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-provas-teste-fechamento-375.png"
+    },
+    {
+      "rota": "/professor/provas/teste-fechamento",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-provas-teste-fechamento-768.png"
+    },
+    {
+      "rota": "/professor/resultado-ano",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "professor/professor-resultado-ano-1440.png"
+    },
+    {
+      "rota": "/professor/resultado-ano",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "professor/professor-resultado-ano-375.png"
+    },
+    {
+      "rota": "/professor/resultado-ano",
+      "perfil": "professor",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "professor/professor-resultado-ano-768.png"
+    },
+    {
+      "rota": "/conta/seguranca",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "publico/conta-seguranca-1440.png"
+    },
+    {
+      "rota": "/conta/seguranca",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "publico/conta-seguranca-375.png"
+    },
+    {
+      "rota": "/conta/seguranca",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "publico/conta-seguranca-768.png"
+    },
+    {
+      "rota": "/convite",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "publico/convite-1440.png"
+    },
+    {
+      "rota": "/convite",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "publico/convite-375.png"
+    },
+    {
+      "rota": "/convite",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "publico/convite-768.png"
+    },
+    {
+      "rota": "/entrar",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "publico/entrar-1440.png"
+    },
+    {
+      "rota": "/entrar",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "publico/entrar-375.png"
+    },
+    {
+      "rota": "/entrar",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "publico/entrar-768.png"
+    },
+    {
+      "rota": "/entrar/nova-senha",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "publico/entrar-nova-senha-1440.png"
+    },
+    {
+      "rota": "/entrar/nova-senha",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "publico/entrar-nova-senha-375.png"
+    },
+    {
+      "rota": "/entrar/nova-senha",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "publico/entrar-nova-senha-768.png"
+    },
+    {
+      "rota": "/entrar/recuperar",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "publico/entrar-recuperar-1440.png"
+    },
+    {
+      "rota": "/entrar/recuperar",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "publico/entrar-recuperar-375.png"
+    },
+    {
+      "rota": "/entrar/recuperar",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "publico/entrar-recuperar-768.png"
+    },
+    {
+      "rota": "/",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "publico/inicio-1440.png"
+    },
+    {
+      "rota": "/",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "publico/inicio-375.png"
+    },
+    {
+      "rota": "/",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "publico/inicio-768.png"
+    },
+    {
+      "rota": "/sem-permissao",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 1440,
+      "arquivo": "publico/sem-permissao-1440.png"
+    },
+    {
+      "rota": "/sem-permissao",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 375,
+      "arquivo": "publico/sem-permissao-375.png"
+    },
+    {
+      "rota": "/sem-permissao",
+      "perfil": "publico",
+      "estado": "padrao",
+      "largura": 768,
+      "arquivo": "publico/sem-permissao-768.png"
+    }
+  ]
+}
