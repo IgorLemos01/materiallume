@@ -1,0 +1,7 @@
+.painel { max-width: 48rem; overflow-wrap: anywhere; }
+.campos { display: grid; gap: 1.25rem; padding: 1rem; margin-block: 1.5rem; min-width: 0; }
+.campos label { display: grid; gap: .4rem; }
+.campos input { max-width: 100%; min-width: 0; }
+.campos small { line-height: 1.5; }
+.painel button { min-height: 44px; padding: .6rem 1rem; }
+.painel li { margin-block: .75rem; }

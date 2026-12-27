@@ -1,0 +1,11 @@
+.painel { max-width: 760px; }
+.campos { display: grid; gap: 20px; border: 1px solid var(--linha); border-radius: var(--raio-cartao); background: var(--superficie); padding: 24px; margin: 0; min-width: 0; }
+.campos legend { font-weight: var(--forte); padding: 0 8px; }
+.campos label { display: grid; gap: 6px; font-weight: var(--forte); }
+.campos input, .campos select { width: 100%; min-width: 0; }
+.campos button { justify-self: start; }
+.previa { margin-top: 32px; border-top: 1px solid var(--linha); padding: 24px 0; }
+.aviso { padding: 16px; border: 1px solid var(--atencao-linha); border-radius: var(--raio); color: var(--atencao); background: var(--atencao-fundo); }
+.aviso[role="alert"] { border-color: var(--erro-linha); color: var(--erro); background: var(--erro-fundo); }
+.previa label:has(input[type="checkbox"]) { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 8px 0; cursor: pointer; }
+.previa input[type="checkbox"] { flex-shrink: 0; width: 24px; height: 24px; }

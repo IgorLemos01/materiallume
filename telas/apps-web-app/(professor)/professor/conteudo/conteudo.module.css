@@ -1,0 +1,19 @@
+.painel { max-width: 1000px; }
+.painel form { display: grid; gap: 16px; }
+.painel fieldset { border: 0; padding: 0; margin: 0; min-width: 0; display: grid; gap: 16px; }
+.painel legend { padding: 0; font-weight: var(--forte); margin-bottom: 12px; }
+.painel label { font-weight: var(--forte); min-width: 0; }
+.painel input, .painel textarea, .painel select { width: 100%; min-width: 0; }
+.painel textarea { resize: vertical; }
+.painel section { background: var(--superficie); border: 1px solid var(--linha); border-radius: var(--raio-cartao); box-shadow: var(--sombra-1); padding: 24px; margin-top: 20px; }
+.grade { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.arquivo { display: grid; gap: 8px; border: 1px dashed var(--campo-borda); border-radius: var(--raio); background: var(--fundo); padding: 16px; }
+.arquivo p { margin: 0; }
+.painel button { justify-self: start; }
+.painel ul, .painel ol { padding-left: 24px; }
+.painel li { margin-bottom: 16px; overflow-wrap: anywhere; }
+.painel li p { margin-bottom: 8px; }
+.painel summary { cursor: pointer; color: var(--azul); }
+.painel pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
+.painel [role=alert] { color: var(--erro); background: var(--erro-fundo); border: 1px solid var(--erro-linha); border-radius: var(--raio); padding: 12px 16px; }
+@media (max-width: 700px) { .grade { grid-template-columns: 1fr; } .painel section { padding: 16px; } }

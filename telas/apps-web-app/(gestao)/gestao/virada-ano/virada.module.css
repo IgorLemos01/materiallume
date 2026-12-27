@@ -1,0 +1,24 @@
+.tela { max-width: 64rem; overflow-wrap: anywhere; }
+.tela h2 { margin-top: 2.5rem; }
+.tela h2:focus, .tela p:focus { outline: 3px solid var(--azul); outline-offset: 2px; }
+.passos { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+.passos li { padding: .4rem .85rem; border: 1px solid var(--linha); border-radius: 99px; font-size: .92rem; background: var(--superficie); color: var(--texto); }
+.passos li[aria-current='step'] { border-color: var(--azul); background: var(--azul-fundo); font-weight: var(--forte); }
+.vivo { min-height: 1.5rem; color: var(--texto); }
+.lista { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .75rem; }
+.aluno { margin: 0; padding: .85rem 1.1rem; border: 1px solid var(--linha); border-radius: var(--raio-cartao); background: var(--superficie); }
+.aluno p { margin: .35rem 0; }
+.semDestino { border-color: var(--atencao-linha); background: var(--atencao-fundo); }
+.nome span { margin-left: .5rem; color: var(--suave); font-size: .9rem; }
+.campos { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: end; margin: .75rem 0; }
+.campos label:not(.marca) { display: grid; gap: .35rem; min-width: 12rem; max-width: 100%; }
+.campos input:not([type='checkbox']), .campos select { min-height: 2.75rem; max-width: 100%; }
+.marca { display: flex; gap: .5rem; align-items: center; min-height: 2.75rem; }
+.bloco { margin: .5rem 0 1rem; padding: .5rem 0; }
+.tela button { min-height: 2.75rem; min-width: 2.75rem; }
+.tela summary { min-height: 2.75rem; padding: .6rem 0; cursor: pointer; }
+.acoes { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0; }
+.aviso { padding: .85rem 1.1rem; border: 1px solid var(--info-linha); border-radius: var(--raio); background: var(--azul-fundo); font-weight: var(--medio); }
+.erro { padding: .6rem .9rem; border: 1px solid var(--erro-linha); border-radius: var(--raio); background: var(--erro-fundo); color: var(--erro); }
+.ok { padding: .6rem .9rem; border: 1px solid var(--sucesso-linha); border-radius: var(--raio); background: var(--sucesso-fundo); color: var(--sucesso); }
+@media (max-width: 480px) { .campos label:not(.marca) { min-width: 100%; } .acoes button { width: 100%; } }

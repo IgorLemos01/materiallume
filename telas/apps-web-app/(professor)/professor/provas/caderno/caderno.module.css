@@ -1,0 +1,8 @@
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.folha { background: #fff; color: #000; border: 1px solid #8aa; padding: 16px; max-width: 210mm; }
+.folha ul { list-style: none; padding-left: 16px; }
+.folha li { break-inside: avoid; page-break-inside: avoid; margin-bottom: 12px; }
+.campos { margin: 12px 0 20px; overflow-wrap: anywhere; }
+.linhas { border-bottom: 1px solid #000; height: 28px; margin: 28px 0 8px; }
+@media (max-width: 450px) { .acoes > * { width: 100%; text-align: center; } }
+@media print { .folha { border: 0; padding: 0; max-width: none; } .folha, .folha * { color: #000 !important; background: #fff !important; } }

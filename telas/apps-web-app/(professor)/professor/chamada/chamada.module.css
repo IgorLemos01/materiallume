@@ -1,0 +1,16 @@
+.cartao { background: var(--superficie); box-shadow: var(--sombra-1); border: 1px solid var(--linha); border-radius: var(--raio-cartao); padding: 20px; margin: 16px 0; max-width: 52rem; }
+.filtros { display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-end; }
+.filtros label { display: block; font-weight: var(--forte); margin-bottom: 4px; }
+.filtros select, .filtros input { min-height: 44px; max-width: 100%; }
+.filtros button { min-height: 44px; }
+.resumo { font-weight: var(--forte); }
+.regra { max-width: 52rem; }
+.alerta { max-width: 52rem; border: 1px solid var(--linha); border-radius: var(--raio-cartao); padding: 12px 16px; background: var(--superficie); }
+.aviso { min-height: 1.5em; margin: 4px 0; }
+.lista { list-style: none; padding: 0; margin: 8px 0 0; }
+.linha { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 52px; padding: 8px 0; border-bottom: 1px solid var(--linha); }
+.nome { flex: 1 1 10rem; min-width: 0; overflow-wrap: anywhere; }
+.estado { color: var(--suave); }
+.situacao { min-height: 44px; min-width: 11rem; max-width: 100%; }
+.linha button { min-height: 44px; min-width: 44px; }
+@media (max-width: 400px) { .cartao { padding: 16px; } .filtros { gap: 12px; } .filtros > div, .filtros button { width: 100%; } .filtros select, .filtros input { width: 100%; } }

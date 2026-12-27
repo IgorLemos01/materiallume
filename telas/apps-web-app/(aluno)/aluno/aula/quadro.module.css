@@ -1,0 +1,9 @@
+.quadro { border-top: 1px solid var(--linha); margin-top: 12px; padding-top: 12px; }
+.quadro h3 { margin: 0 0 8px; }
+.chamada { border: 2px solid var(--linha); border-radius: var(--raio-cartao); padding: 12px; margin: 8px 0; }
+.chamada h4 { margin: 0 0 8px; }
+.botoes { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.botoes button { min-height: 44px; min-width: 44px; }
+.reconectando { border-left: 4px solid currentColor; padding-left: 8px; }
+.area { margin: 8px 0; }
+.tela { display: block; width: 100%; max-width: 40rem; aspect-ratio: 5 / 3; background: #fff; border: 2px solid var(--linha); border-radius: var(--raio-cartao); touch-action: none; user-select: none; -webkit-user-select: none; cursor: crosshair; }

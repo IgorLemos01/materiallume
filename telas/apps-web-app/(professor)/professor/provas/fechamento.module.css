@@ -1,0 +1,5 @@
+.painel { margin: 24px 0; padding: 20px; border: 1px solid var(--linha); border-radius: var(--raio-cartao); box-shadow: var(--sombra-1); background: var(--superficie); overflow-wrap: anywhere; }
+.painel summary { min-height: 48px; padding: 12px 0; cursor: pointer; }
+.painel button { min-height: 48px; margin: 8px 8px 8px 0; }
+.dialogo { color: var(--texto); border: 1px solid var(--linha); box-shadow: var(--sombra-2); border-radius: var(--raio-cartao); padding: 24px; width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); overflow: auto; box-sizing: border-box; }
+.dialogo::backdrop { background: rgb(10 35 66 / 45%); }

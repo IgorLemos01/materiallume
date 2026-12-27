@@ -1,0 +1,26 @@
+.habilidade { overflow-wrap: anywhere; }
+.codigo { font-weight: var(--forte); white-space: nowrap; }
+.descricao { color: var(--suave); font-size: .9em; margin-left: .35em; }
+.semDescricao { color: var(--suave); font-size: .85em; font-style: italic; margin-left: .35em; }
+.bloco { display: block; }
+.bloco .codigo { display: block; }
+.bloco .descricao { display: block; margin-left: 0; margin-top: 2px; }
+.bloco .semDescricao { display: block; margin-left: 0; }
+.botao {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font: inherit;
+  font-size: .9em;
+  font-weight: var(--medio);
+  line-height: 1.2;
+  color: var(--azul);
+  background: transparent;
+  border: 0;
+  border-radius: var(--raio-chip);
+  box-shadow: none;
+  padding: 0 4px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.botao:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; }

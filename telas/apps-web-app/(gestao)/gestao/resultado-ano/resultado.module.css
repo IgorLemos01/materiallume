@@ -1,0 +1,7 @@
+.filtros, .acoes { display: flex; flex-wrap: wrap; gap: 1rem; }
+.filtros { margin-block-end: 1.5rem; align-items: end; }
+.acoes { margin-block-start: 1rem; gap: .75rem; }
+.alunos { display: grid; gap: 1.5rem; padding-inline-start: 0; list-style: none; }
+.alunos button, .alunos form { margin-block-start: .75rem; }
+.alunos .acoes button { margin-block-start: 0; }
+.materias { display: grid; gap: .75rem; padding-inline-start: 0; list-style: none; }

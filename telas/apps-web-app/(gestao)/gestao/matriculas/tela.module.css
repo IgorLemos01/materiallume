@@ -1,0 +1,9 @@
+.aluno { border-top: 1px solid var(--linha); padding: 1.25rem 0; overflow-wrap: anywhere; }
+.aluno h2 { font-size: 1.2rem; margin-bottom: .5rem; }
+.aluno form { margin-top: 1rem; max-width: 44rem; }
+.aluno fieldset { display: grid; gap: 1rem; min-width: 0; }
+.aluno label { display: grid; gap: .4rem; }
+.aluno input:not([type=checkbox]), .aluno select { max-width: 100%; width: 100%; box-sizing: border-box; }
+.aluno .confirmacao { display: flex; align-items: flex-start; gap: .6rem; }
+.aluno button { justify-self: start; }
+.aluno summary { cursor: pointer; min-height: 44px; display: list-item; padding-top: .5rem; }

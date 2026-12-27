@@ -1,0 +1,16 @@
+.painel { max-width: 52rem; overflow-wrap: anywhere; margin-block: 1.5rem; }
+.painel button, .painel summary { min-height: 44px; padding: .65rem .8rem; cursor: pointer; }
+.painel summary { font-weight: var(--medio); }
+.aluno { background: var(--superficie); box-shadow: var(--sombra-1); border: 1px solid var(--linha); border-radius: var(--raio-cartao); padding: clamp(.8rem, 3vw, 1.5rem); margin-block: 1rem; }
+.aluno h2 { margin-top: 0; }
+.aluno dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; }
+.aluno dt { font-weight: var(--medio); }
+.aluno dd { margin: .4rem 0; }
+.formulario fieldset, .revogar fieldset { min-width: 0; padding: 1rem; border: 1px solid var(--linha); }
+.formulario label { display: grid; gap: .4rem; margin-block: 1rem; }
+.formulario input { min-width: 0; }
+.painel .opcao { display: flex; gap: .65rem; align-items: flex-start; min-height: 44px; line-height: 1.5; }
+.opcao input { flex-shrink: 0; width: 1.2rem; height: 1.2rem; margin-top: .2rem; }
+.revogar { margin-block: 1rem; }
+.perigo { background: var(--erro); border-color: var(--erro); color: #fff; }
+.perigo:hover { background: #861a15; border-color: #861a15; }

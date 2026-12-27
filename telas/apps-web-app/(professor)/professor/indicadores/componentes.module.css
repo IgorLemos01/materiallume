@@ -1,0 +1,14 @@
+.grafico { list-style: none; padding: 0; margin: 24px 0; display: grid; gap: 18px; }
+.linha { display: grid; grid-template-columns: minmax(200px, 1.3fr) 2fr 84px; align-items: start; gap: 16px; }
+.rotulo { min-width: 0; }
+.trilho { position: relative; background: var(--trilho); height: 12px; border-radius: 99px; margin-top: 4px; }
+.barra { background: var(--azul); height: 100%; border-radius: 99px; }
+.limite { position: absolute; top: -5px; bottom: -5px; margin-left: -2px; border-left: 3px dashed var(--texto); outline: 1px solid var(--superficie); }
+.valor { margin-top: 4px; white-space: nowrap; font-size: .95rem; }
+.legenda { color: var(--suave); font-size: .85rem; margin: 0; }
+@media (max-width: 700px) {
+  .linha { grid-template-columns: 1fr 72px; gap: 8px; }
+  .rotulo { grid-column: 1 / -1; }
+  .trilho { grid-column: 1; }
+  .valor { grid-column: 2; }
+}

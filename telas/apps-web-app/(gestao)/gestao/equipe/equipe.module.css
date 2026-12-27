@@ -1,0 +1,10 @@
+.tela { max-width: 60rem; overflow-wrap: anywhere; }
+.tela h2 { margin-top: 2.5rem; }
+.tela label:not(:has([type="checkbox"])) { display: grid; gap: .4rem; max-width: 26rem; }
+.tela article { margin: 1rem 0; padding: 1rem 1.25rem; border: 1px solid var(--linha); border-radius: var(--raio-cartao); background: var(--superficie); box-shadow: var(--sombra-0); }
+.tela article h4 { margin: 0; }
+.tela article p { margin: .5rem 0; }
+.tela summary { min-height: 2.75rem; padding: .6rem 0; cursor: pointer; }
+.confirmacao { margin: 2rem 0; border: 1px solid var(--linha); padding: 1rem; min-width: 0; }
+.confirmacao input, .confirmacao select { width: 100%; max-width: 100%; box-sizing: border-box; }
+.confirmacao button { max-width: 100%; min-height: 2.75rem; white-space: normal; }

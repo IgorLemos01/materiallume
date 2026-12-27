@@ -1,0 +1,5 @@
+import { defineConfig } from '@playwright/test';
+const porta = 38250;
+const url = `http://127.0.0.1:${porta}`;
+export default defineConfig({ testDir:'.', testMatch:'fluxo.spec.ts', workers:1, timeout:120000, use:{baseURL:url,headless:true},
+ webServer:{command:`LUME_E2E=1 pnpm exec next dev --webpack --hostname 127.0.0.1 --port ${porta}`,cwd:process.cwd(),url,timeout:120000,reuseExistingServer:false} });
