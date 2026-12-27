@@ -1,0 +1,24 @@
+# Roteiro: Outras funções da secretaria
+
+- **Público:** secretaria da rede.
+- **Objetivo:** Visão geral das telas de gestão acessíveis pela secretaria além de indicadores e importação.
+- **Duração total:** 120 s (2 min 00 s).
+- **Manual:** `docs/academy/usuario/secretaria/outras-funcoes.md`
+
+| Nº | Duração (s) | Narração | Captura | O que animar | Texto na tela |
+|---|---|---|---|---|---|
+| 1 | 7 | Você vai aprender: outras funções da secretaria. Matrículas, equipe, convites, correções, virada, acolhimento, aparelhos, consentimentos, Professor-IA, anulações. | `docs/academy/capturas/gestao/gestao-1440.png` | zoom suave na tela inteira; título entra com fade | Outras funções da secretaria |
+| 2 | 10 | Matrículas da rede: escolha a escola, depois a turma, Consultar turma. Encerrar, reabrir, agendar. Regras iguais à direção: data no fuso de São Paulo, nada apagado, CSV não encerra. | `docs/academy/capturas/gestao/gestao-matriculas-1440.png` | zoom em "Matrículas", destaque no fluxo escola → turma → consultar | Matrículas da rede |
+| 3 | 10 | Equipe da rede: escolha a escola. Consulte professores com vínculo. "Sem turma" = sem lotação vigente. Pôr professor, chamar substituto, trocar titular. Ninguém convida perfil igual ou maior. | `docs/academy/capturas/gestao/gestao-equipe-1440.png` | zoom em "Equipe da escola", destaque nas ações | Equipe da rede |
+| 4 | 10 | Convites de acesso: secretaria convida direção da própria rede. Informe e-mail profissional. Convite: 48h, uso único. Reenviar cancela anterior. Pendente não dá acesso. Segundo fator obrigatório. | `docs/academy/capturas/gestao/gestao-convites-1440.png` | zoom em "Convites de acesso", destaque no fluxo de convite para direção | Convites para direção |
+| 5 | 10 | Correções de nota: secretaria vê só totais por escola. Sem nomes, justificativas ou professor. Filtros por período, turma, professor. Baixar CSV com totais. Não marca como vista. | `docs/academy/capturas/gestao/gestao-correcoes-de-nota-1440.png` | zoom em "Correções de nota", destaque em "totais por escola" | Correções: totais por escola |
+| 6 | 10 | Virada do ano letivo: secretaria pode fazer a virada das escolas da rede. Só a direção pode desfazer. Escolha escola, simular, ajustar, aplicar. Professores não copiados: use "Abrir a Equipe" depois. | `docs/academy/capturas/gestao/gestao-virada-ano-1440.png` | zoom em "Virada do ano", destaque no botão "Aplicar" e aviso "só direção desfaz" | Virada da rede |
+| 7 | 10 | Acolhimento da rede: mesmos avisos da direção, para escolas da rede. Ver, marcar acompanhado, registrar comunicação ao Conselho Tutelar. Só apelido, não nome. | `docs/academy/capturas/gestao/gestao-acolhimento-1440.png` | zoom em "Avisos de acolhimento", destaque nas ações | Acolhimento da rede |
+| 8 | 10 | Aparelhos da rede: aprovar, revogar, ver sincronização das escolas da rede. Etiqueta QR identifica fisicamente. Revogar não apaga dados no servidor. | `docs/academy/capturas/gestao/gestao-aparelhos-1440.png` | zoom em "Aparelhos", destaque nas ações | Aparelhos da rede |
+| 9 | 10 | Consentimentos e pedido da família: consultar consentimentos e atender pedidos nas escolas da rede. Baixar dados (HTML/JSON) ou simular exclusão. Exige segundo fator. | `docs/academy/capturas/gestao/gestao-consentimentos-1440.png` | zoom em "Consentimentos", destaque em "Pedido da família" | Consentimentos da rede |
+| 10 | 10 | Professor-IA da rede: liberar para turmas das escolas da rede. Chave mestra por pessoa/escola. Revogar encerra turmas. 5 erros bloqueia 15 min. | `docs/academy/capturas/gestao/gestao-professor-ia-1440.png` | zoom em "Professor-IA", destaque em chave mestra e liberação | Professor-IA da rede |
+| 11 | 10 | Anulações de prova da rede: anular questões das escolas da rede. Recalcula notas. Quem acertou não perde pontos. Sem desfazer na tela. | `docs/academy/capturas/gestao/gestao-anulacoes-1440.png` | zoom em "Anulações", destaque no fluxo de anulação | Anulações da rede |
+| 12 | 13 | Diferenças chave: secretaria vê totais (indicadores, correções); direção vê detalhes. Secretaria convida direção; direção convida professor. Só direção desfaz virada. "Menos de 5" protege privacidade nos indicadores. | `docs/academy/capturas/gestao/gestao-1440.png` | ícones de comparação aparecem: "totais vs detalhes", "convida direção vs professor", "só direção desfaz", "menos de 5" | Diferenças chave |
+| 13 | 15 | Resumo. 1. Secretaria acessa múltiplas escolas: matrículas, equipe, convites (direção), virada, acolhimento, aparelhos, consentimentos, Professor-IA, anulações. 2. Visão de totais: indicadores com "Menos de 5", correções só totais por escola. 3. Só direção desfaz virada; secretaria convida direção, não professor; segundo fator em tudo. | `docs/academy/capturas/gestao/gestao-1440.png` | três tópicos entram um a um; transição de saída | Resumo em 3 pontos |
+
+Última cena: resumo em 3 pontos, na ordem acima.
